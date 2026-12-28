@@ -1,0 +1,1 @@
+O Quick apontou que a taxa ainda podia mudar. Já acertamos isso no desenho. Dá uma conferida nas tarefas 2.3 e 2.11 e tira o que sobrou dessa configuração? Quero rodar também os testes que ficaram opcionais. Deixa tudo pronto pra eu clicar em Run all tasks.

@@ -1,0 +1,15 @@
+# Uso: mvn package && docker compose up --build
+# Perfil teste (opcional): SPRING_PROFILES_ACTIVE=teste docker compose up --build
+services:
+  aurora:
+    build: .
+    ports:
+      # Publicado somente na máquina local, nunca em servidor externo.
+      - "127.0.0.1:8082:8082"
+    environment:
+      # Escuta em todas as interfaces dentro do container; o acesso externo é limitado pela publicação acima.
+      SERVER_ADDRESS: "0.0.0.0"
+      SPRING_PROFILES_ACTIVE: "${SPRING_PROFILES_ACTIVE:-}"
+    volumes:
+      # Persiste ./dados/aurora (padrão) e ./dados/teste/aurora-teste (perfil teste).
+      - ./dados:/app/dados

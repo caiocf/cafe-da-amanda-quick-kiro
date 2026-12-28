@@ -1,0 +1,1 @@
+Boa, essa opção de mudar a taxa pela API passou batida. Por enquanto são R$ 7 na entrega e pronto. Pede pro Kiro ajustar isso na spec da oficina? Quero manter os R$ 5 do pedido antigo. Só ajusta a spec, que eu vou acompanhar a implementação pela IDE.

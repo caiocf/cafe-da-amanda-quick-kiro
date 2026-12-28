@@ -1,0 +1,9 @@
+Reunião operacional — 15/12/2026, 9h
+Participantes: Marina (proprietária), Bia (balcão), Leo (cozinha), Rui (entregas).
+Bia: preciso encontrar o pedido pelo número e corrigir itens antes de confirmar.
+Leo: quero ver os pedidos confirmados e marcar quando estiverem prontos.
+Rui: preciso ver endereço e observações antes de sair. Retirada no balcão não entra na fila de entrega.
+Marina: registrar cancelamento antes de sair para entrega; não apagar histórico. Pagamento será anotado como dinheiro, Pix ou cartão, sem integração. A taxa ainda será revisada pela gerência.
+
+
+Adendo de 21/12: Bia pediu campos separados de CEP, rua, número, complemento, bairro, cidade, UF e referência. Rui confirmou que complemento e referência são opcionais. Se o preenchimento automático falhar, o atendente deve poder digitar o endereço. Para retirada, não pedir endereço.

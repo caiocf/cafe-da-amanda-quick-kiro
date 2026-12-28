@@ -1,0 +1,6 @@
+codigo,produto,categoria,preco_brl,disponivel
+P01,Espresso,Bebidas,7.00,sim
+P02,Cappuccino,Bebidas,12.00,sim
+P03,Pão de queijo,Salgados,6.00,sim
+P04,Bolo de cenoura,Doces,9.00,sim
+P05,Croissant,Salgados,11.00,nao

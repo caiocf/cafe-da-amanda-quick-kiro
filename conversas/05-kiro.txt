@@ -1,0 +1,1 @@
+Vamos montar o sistema da Marina? O Quick deixou o briefing aqui e eu anotei as decisões em oficina.md. Começa pelos requisitos, em português. Quero conferir o que acontece com o pedido 103 antes de pensar no código.

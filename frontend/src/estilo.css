@@ -1,0 +1,18 @@
+body { font-family: system-ui, sans-serif; margin: 0; color: #2b2118; background: #faf6f1; }
+.topo { background: #5b3a21; color: #fff; padding: 0.75rem 1.5rem; display: flex; gap: 2rem; align-items: center; }
+.topo h1 { font-size: 1.25rem; margin: 0; }
+.aba { background: transparent; color: #5b3a21; border: 1px solid #c8873a; padding: 0.5rem 1rem; cursor: pointer; border-radius: 4px; }
+.aba.ativa { background: #c8873a; color: #fff; }
+.topo .aba { color: #fff; border: 0; }
+main { padding: 1.5rem; max-width: 960px; margin: 0 auto; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; background: #fff; }
+th, td { text-align: left; padding: 0.5rem; border-bottom: 1px solid #e5d9cc; }
+label { display: block; margin-bottom: 0.75rem; }
+label input:not([type=checkbox]) { display: block; width: 100%; max-width: 360px; padding: 0.4rem; }
+label.linha { display: flex; gap: 0.5rem; align-items: center; }
+.erro, .erro-campo { color: #b00020; }
+.erro-campo { display: block; font-size: 0.875rem; }
+.formulario { background: #fff; padding: 1rem; border-radius: 6px; }
+.pendente { border: 2px solid #b00020; background: #fdecee; }
+.aviso-horario { color: #8a5a00; font-weight: 600; }
+fieldset.endereco { border: 1px solid #e5d9cc; margin-bottom: 0.75rem; }

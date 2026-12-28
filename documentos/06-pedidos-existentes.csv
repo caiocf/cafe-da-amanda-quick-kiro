@@ -1,0 +1,4 @@
+id,data,cliente,itens,modalidade,subtotal,taxa,total,status
+101,2026-12-12,Cliente A,2x P02 + 1x P03,entrega,30.00,5.00,35.00,entregue
+102,2026-12-12,Cliente B,1x P01 + 1x P04,retirada,16.00,0.00,16.00,retirado
+103,2026-12-20,Cliente D,1x P02 + 2x P03,entrega,24.00,7.00,31.00,pronto

@@ -1,0 +1,1 @@
+Achei as datas em documentos/06-pedidos-existentes.csv. O 101 e o 102 são de 12/12/2026 e o 103 de 20/12/2026. Ajusta pra mim? A outra coisa é a frase no erro do CEP. O servidor já diz “Digite o endereço” e a tela repete “Preencha o endereço manualmente”. Deixa só uma orientação. Eu rodo os testes aqui.

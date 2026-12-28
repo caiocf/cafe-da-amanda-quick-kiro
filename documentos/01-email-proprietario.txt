@@ -1,0 +1,11 @@
+De: Marina, proprietária do Café da Amanda
+Para: equipe de atendimento
+Data: 14/12/2026
+Assunto: Precisamos organizar os pedidos
+
+Pessoal, no sábado perdemos dois pedidos anotados em papel. Quero uma tela simples para registrar nome, contato, produtos, quantidades e endereço quando for entrega. Precisamos saber quanto cobrar sem fazer conta na calculadora e acompanhar o que ainda está na cozinha. Não quero loja virtual nem pagamento online nesta primeira versão. O atendente continua recebendo pedidos por telefone e WhatsApp.
+
+Complemento da Marina (20/12/2026): precisamos cadastrar e editar produtos, categorias, preços e disponibilidade. Pedidos antigos devem preservar o preço praticado na venda.
+
+
+Complemento da proprietária, 21/12/2026: nesta primeira versão o atendente digita os pedidos na página web, inclusive os recebidos por telefone ou WhatsApp. Queremos informar CEP e preencher o endereço automaticamente quando possível, corrigindo os campos manualmente se necessário. Integração automática com WhatsApp fica para uma fase futura.

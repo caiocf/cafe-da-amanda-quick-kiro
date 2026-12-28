@@ -1,0 +1,5 @@
+Comunicado interno — aprovado por Marina em 18/12/2026
+Vigência: 19/12/2026
+Taxa fixa de entrega: R$ 7,00 por pedido (substitui R$ 5,00). Retirada: gratuita.
+Atendimento das 8h às 18h. Entrega requer endereço e contato. Não prometer prazo automático nesta versão.
+Fluxo: confirmado > em preparo > pronto > saiu para entrega > entregue. Para retirada: pronto > retirado. Cancelamento permitido antes da saída ou retirada, com motivo. Pedido cancelado não entra na fila ativa.
