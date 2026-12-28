@@ -14,7 +14,7 @@
   <groupId>br.com.cafeaurora</groupId>
   <artifactId>sistema-pedidos</artifactId>
   <version>0.0.1-SNAPSHOT</version>
-  <name>sistema-pedidos-cafe-aurora</name>
+  <name>Café da Amanda</name>
 
   <properties>
     <java.version>21</java.version>
